@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Project artifacts (regenerable / large / not source)
+faiss_index/
+data/*.csv
+!data/.gitkeep
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
